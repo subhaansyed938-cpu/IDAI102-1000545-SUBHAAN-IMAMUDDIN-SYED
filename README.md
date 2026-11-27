@@ -185,7 +185,7 @@ The opening screen pairs a custom base64-encoded coastal waterfall SVG scene (fe
 The top action bar keeps the primary `+ Log Drink` button in first view alongside synced tab pills (`Dashboard`, `Badges`, `Vessels`), above an equal-height 3-panel Hero Studio (`Fluid Chamber`, `Companion Coach`, `Hydro Art Vault`), four KPI cards, and 3D container logging chips.
 
 <div align="center">
-<img src="assets/screenshots/Screenshot 2026-11-27 171108.png" alt="Screen 2: Dashboard Studio in Coastal Oasis Light Mode" width="850" style="border-radius: 12px; border: 1.5px solid #1A7887; box-shadow: 0 8px 24px rgba(15,41,51,0.12);"/>
+<img src="assets/Screenshot 2026-11-27 171108.png" alt="Screen 2: Dashboard Studio in Coastal Oasis Light Mode" width="850" style="border-radius: 12px; border: 1.5px solid #1A7887; box-shadow: 0 8px 24px rgba(15,41,51,0.12);"/>
 <p><em>Figure 2: Coastal Oasis Light Dashboard showing the 3D animated glass Fluid Chamber, reactive sipping HydroBuddy Turtle with mood badge, Hydro Art Vault, 4 KPI metrics, and 3D vessel cards.</em></p>
 </div>
 
@@ -193,7 +193,7 @@ The top action bar keeps the primary `+ Log Drink` button in first view alongsid
 Toggling Deep Tide Dark Mode adapts every card surface, divider ornament, Altair chart axis, modal dialog, and 3D glass reflection cleanly to low-glare coastal slate (`#101B21`), while showing HydroBuddy's Python-Turtle golden shell trim, floating gold crown, aviator sunglasses, and the Ocean Championship Rosette.
 
 <div align="center">
-<img src="assets/screenshots/Screenshot 2026-11-27 172148.png" alt="Screen 3: Deep Tide Dark Mode at 105% Goal" width="850" style="border-radius: 12px; border: 1.5px solid #1A7887; box-shadow: 0 8px 24px rgba(0,0,0,0.3);"/>
+<img src="assets/Screenshot 2026-11-27 172148.png" alt="Screen 3: Deep Tide Dark Mode at 105% Goal" width="850" style="border-radius: 12px; border: 1.5px solid #1A7887; box-shadow: 0 8px 24px rgba(0,0,0,0.3);"/>
 <p><em>Figure 3: Deep Tide Dark Mode showcasing 105% 3D bottle fill with goal sparkles, ecstatic companion crown & shades state, and Ocean Championship Rosette reward.</em></p>
 </div>
 
@@ -201,7 +201,7 @@ Toggling Deep Tide Dark Mode adapts every card surface, divider ornament, Altair
 Unlocked milestones illuminate in deep coastal teal (`#1A7887`) with 3D trophy emblems alongside the 4-piece Pillow `HeadlessTurtle` Collector Vault (`Crystal Droplet`, `Spring Hiker & Turtle`, `Hydration Sprout`, and `Ocean Rosette`).
 
 <div align="center">
-<img src="assets/screenshots/Screenshot 2026-11-27 173007.png" alt="Screen 4: Wall of Badges & Hydro Art Vault" width="850" style="border-radius: 12px; border: 1.5px solid #1A7887; box-shadow: 0 8px 24px rgba(15,41,51,0.12);"/>
+<img src="assets/Screenshot 2026-11-27 173007.png" alt="Screen 4: Wall of Badges & Hydro Art Vault" width="850" style="border-radius: 12px; border: 1.5px solid #1A7887; box-shadow: 0 8px 24px rgba(15,41,51,0.12);"/>
 <p><em>Figure 4: Living Wall of Badges at 5 of 5 Complete with 3D trophy emblems plus all 4 unlocked procedural artworks rendered in-memory by HeadlessTurtle + Pillow.</em></p>
 </div>
 
@@ -209,7 +209,7 @@ Unlocked milestones illuminate in deep coastal teal (`#1A7887`) with 3D trophy e
 Interactive studio featuring a 3D vessel lineup banner, five clickable 3D beverage containers (`Coffee Mug`, `Water Glass`, `Travel Tumbler`, `Sports Bottle`, `Hydro Flask`), and 3D age cohort persona cards with one-click goal calibration.
 
 <div align="center">
-<img src="assets/screenshots/Screenshot 2026-11-27 172451.png" alt="Screen 5: Vessel & Hydration Calibration Studio" width="850" style="border-radius: 12px; border: 1.5px solid #1A7887; box-shadow: 0 8px 24px rgba(15,41,51,0.12);"/>
+<img src="assets/Screenshot 2026-11-27 172451.png" alt="Screen 5: Vessel & Hydration Calibration Studio" width="850" style="border-radius: 12px; border: 1.5px solid #1A7887; box-shadow: 0 8px 24px rgba(15,41,51,0.12);"/>
 <p><em>Figure 5: Interactive 3D Vessel & Hydration Calibration Studio with one-tap container logging and WHO / EFSA cohort persona cards.</em></p>
 </div>
 
