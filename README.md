@@ -17,10 +17,10 @@
 > **Assignment Title:** Design 'WaterBuddy': Your Daily Hydration Companion  
 > **Type of Assessment:** Formative Assessment 2 (FA-2: Developing and Deploying App Using Python)  
 > **Scenario Track:** WellNest Technologies Pvt. Ltd. | Hydration Habit System  
-> **Student Developer:** Parth Pravinbhai Gajera (Candidate ID: `1000544`)  
-> **Project Partner:** Subhan Syed  
+> **Student Developer:** Subhaan Imamuddin Syed (Candidate ID: `1000545`)  
+> **Project Partner:** Path Gaiera 
 > **School / Institutional Partner:** Aspee Nutan Academy / WACP International  
-> **Foundational Planning Atlas:** [Canva Visual Atlas ID: DAHars3Lfk4](https://www.canva.com/design/DAHars3Lfk4/1NikvoNTGVTVM2JzmDzuBQ/edit)  
+> **Foundational Planning Atlas:** [Canva Visual Atlas ID: DAHaMtZ-7e8](https://www.canva.com/design/DAHaMtZ-7e8/n84luFgkTNmd7cwaOCu89Q/edit)  
 
 > **Live Interactive Application:** [https://idai102-1000545-subhaan-imamuddin-syed-eyhgzunqeshe2epqp6gac6.streamlit.app/](https://idai102-1000545-subhaan-imamuddin-syed-eyhgzunqeshe2epqp6gac6.streamlit.app/)
 
@@ -79,7 +79,7 @@ flowchart TD
 | **ILO 2: Real-Time Data Processing** | Storing structured intake dictionaries inside `st.session_state` keeps totals, Altair charts, badge thresholds, and undo actions synchronized automatically. | Built an instant `intake_history` list storing `id`, `time`, `vessel`, `amount`, and cumulative `running_total` so KPI cards, Altair timeline & consistency charts, and the ledger update together. |
 | **ILO 3: Interactive Streamlit Web Interface** | A calm, cohesive color token table, modal dialogs, and `.streamlit/config.toml` prevent harsh contrast clashes across light mode, dark mode, and mobile screens. | Configured Coastal Oasis Light default + Deep Tide Dark toggle, top-bar `+ Log Drink` `@st.dialog` modal, equal-height 3-panel Hero Studio, and `@media (max-width: 920px)` phone stacking. |
 | **ILO 4: Creative Visual Elements** | Base64-encoded SVG art and Pillow trigonometric turtle geometry eliminate OS display dependencies and render crisply across Windows, macOS, and cloud Linux. | Created a panoramic coastal waterfall welcome scene with hiker man and sea turtle, bespoke SVG vessel and badge icons, and a 4-piece `HeadlessTurtle` art vault. |
-| **ILO 5: Public Cloud Deployment** | Pinning minimal libraries in `requirements.txt` and shipping `.streamlit/config.toml` keeps cloud builds fast and theme-accurate on first visit. | Deployed `app.py`, `requirements.txt`, and `.streamlit/config.toml` publicly on [Streamlit Community Cloud](https://waterbuddy-parth-gajera.streamlit.app/). |
+| **ILO 5: Public Cloud Deployment** | Pinning minimal libraries in `requirements.txt` and shipping `.streamlit/config.toml` keeps cloud builds fast and theme-accurate on first visit. | Deployed `app.py`, `requirements.txt`, and `.streamlit/config.toml` publicly on [Streamlit Community Cloud]( https://idai102-1000545-subhaan-imamuddin-syed-eyhgzunqeshe2epqp6gac6.streamlit.app/). |
 
 ---
 
@@ -173,43 +173,43 @@ flowchart TD
     S2 --> S5["Vessel & Calibration Studio<br>(5 Custom SVG Containers + WHO/EFSA Age Guide)"]
 ```
 
-### 5.1 Welcome & Onboarding Landscape (`onboarding_v3.png`)
+### 5.1 Welcome & Onboarding Landscape (`Screenshot 2026-11-27 171015.png`)
 The opening screen pairs a custom base64-encoded coastal waterfall SVG scene (featuring alpine ridges, animated cascading falls, coastal coral lighthouse, reeds, a hydrated hiker holding a teal bottle, and HydroBuddy the Sea Turtle) with cohort calibration, companion selection, and a live 7-situation expression previewer.
 
 <div align="center">
-<img src="assets/screenshots/onboarding_v3.png" alt="Screen 1: Coastal Spring Welcome & Onboarding Gateway" width="850" style="border-radius: 12px; border: 1.5px solid #1A7887; box-shadow: 0 8px 24px rgba(15,41,51,0.12);"/>
+<img src="assets/screenshots/Screenshot 2026-11-27 171015.png" alt="Screen 1: Coastal Spring Welcome & Onboarding Gateway" width="850" style="border-radius: 12px; border: 1.5px solid #1A7887; box-shadow: 0 8px 24px rgba(15,41,51,0.12);"/>
 <p><em>Figure 1: Coastal Oasis Light welcome screen with animated waterfall horizon art, Python-Turtle Sea Turtle live expression previewer, and cohort calibration.</em></p>
 </div>
 
-### 5.2 Main Dashboard Studio Light Mode (`dashboard_v3.png`)
+### 5.2 Main Dashboard Studio Light Mode (`Screenshot 2026-11-27 171108.png`)
 The top action bar keeps the primary `+ Log Drink` button in first view alongside synced tab pills (`Dashboard`, `Badges`, `Vessels`), above an equal-height 3-panel Hero Studio (`Fluid Chamber`, `Companion Coach`, `Hydro Art Vault`), four KPI cards, and 3D container logging chips.
 
 <div align="center">
-<img src="assets/screenshots/dashboard_v3.png" alt="Screen 2: Dashboard Studio in Coastal Oasis Light Mode" width="850" style="border-radius: 12px; border: 1.5px solid #1A7887; box-shadow: 0 8px 24px rgba(15,41,51,0.12);"/>
+<img src="assets/screenshots/Screenshot 2026-11-27 171108.png" alt="Screen 2: Dashboard Studio in Coastal Oasis Light Mode" width="850" style="border-radius: 12px; border: 1.5px solid #1A7887; box-shadow: 0 8px 24px rgba(15,41,51,0.12);"/>
 <p><em>Figure 2: Coastal Oasis Light Dashboard showing the 3D animated glass Fluid Chamber, reactive sipping HydroBuddy Turtle with mood badge, Hydro Art Vault, 4 KPI metrics, and 3D vessel cards.</em></p>
 </div>
 
-### 5.3 Deep Tide Dark Mode at 105% Goal (`dashboard_dark_v2.png`)
+### 5.3 Deep Tide Dark Mode at 105% Goal (`Screenshot 2026-11-27 172148.png`)
 Toggling Deep Tide Dark Mode adapts every card surface, divider ornament, Altair chart axis, modal dialog, and 3D glass reflection cleanly to low-glare coastal slate (`#101B21`), while showing HydroBuddy's Python-Turtle golden shell trim, floating gold crown, aviator sunglasses, and the Ocean Championship Rosette.
 
 <div align="center">
-<img src="assets/screenshots/dashboard_dark_v2.png" alt="Screen 3: Deep Tide Dark Mode at 105% Goal" width="850" style="border-radius: 12px; border: 1.5px solid #1A7887; box-shadow: 0 8px 24px rgba(0,0,0,0.3);"/>
+<img src="assets/screenshots/Screenshot 2026-11-27 172148.png" alt="Screen 3: Deep Tide Dark Mode at 105% Goal" width="850" style="border-radius: 12px; border: 1.5px solid #1A7887; box-shadow: 0 8px 24px rgba(0,0,0,0.3);"/>
 <p><em>Figure 3: Deep Tide Dark Mode showcasing 105% 3D bottle fill with goal sparkles, ecstatic companion crown & shades state, and Ocean Championship Rosette reward.</em></p>
 </div>
 
-### 5.4 Wall of Badges & Hydro Art Collector Vault (`badges_v3.png`)
+### 5.4 Wall of Badges & Hydro Art Collector Vault (`Screenshot 2026-11-27 173007.png`)
 Unlocked milestones illuminate in deep coastal teal (`#1A7887`) with 3D trophy emblems alongside the 4-piece Pillow `HeadlessTurtle` Collector Vault (`Crystal Droplet`, `Spring Hiker & Turtle`, `Hydration Sprout`, and `Ocean Rosette`).
 
 <div align="center">
-<img src="assets/screenshots/badges_v3.png" alt="Screen 4: Wall of Badges & Hydro Art Vault" width="850" style="border-radius: 12px; border: 1.5px solid #1A7887; box-shadow: 0 8px 24px rgba(15,41,51,0.12);"/>
+<img src="assets/screenshots/Screenshot 2026-11-27 173007.png" alt="Screen 4: Wall of Badges & Hydro Art Vault" width="850" style="border-radius: 12px; border: 1.5px solid #1A7887; box-shadow: 0 8px 24px rgba(15,41,51,0.12);"/>
 <p><em>Figure 4: Living Wall of Badges at 5 of 5 Complete with 3D trophy emblems plus all 4 unlocked procedural artworks rendered in-memory by HeadlessTurtle + Pillow.</em></p>
 </div>
 
-### 5.5 Vessel & Hydration Calibration Studio (`vessel_studio_v2.png`)
+### 5.5 Vessel & Hydration Calibration Studio (`Screenshot 2026-11-27 172451.png`)
 Interactive studio featuring a 3D vessel lineup banner, five clickable 3D beverage containers (`Coffee Mug`, `Water Glass`, `Travel Tumbler`, `Sports Bottle`, `Hydro Flask`), and 3D age cohort persona cards with one-click goal calibration.
 
 <div align="center">
-<img src="assets/screenshots/vessel_studio_v2.png" alt="Screen 5: Vessel & Hydration Calibration Studio" width="850" style="border-radius: 12px; border: 1.5px solid #1A7887; box-shadow: 0 8px 24px rgba(15,41,51,0.12);"/>
+<img src="assets/screenshots/Screenshot 2026-11-27 172451.png" alt="Screen 5: Vessel & Hydration Calibration Studio" width="850" style="border-radius: 12px; border: 1.5px solid #1A7887; box-shadow: 0 8px 24px rgba(15,41,51,0.12);"/>
 <p><em>Figure 5: Interactive 3D Vessel & Hydration Calibration Studio with one-tap container logging and WHO / EFSA cohort persona cards.</em></p>
 </div>
 
@@ -362,11 +362,11 @@ streamlit run app.py
 
 ## 14. Academic Integrity Statement
 
-This submission comprises our complete Streamlit codebase ([app.py](app.py)), Streamlit theme config ([.streamlit/config.toml](.streamlit/config.toml)), dependency manifest ([requirements.txt](requirements.txt)), and documentation ([README.md](README.md)) built by **Parth Pravinbhai Gajera** (Candidate ID: `1000544`) and project partner **Subhan Syed** for **IDAI 102: Python Programming** at **Aspee Nutan Academy / WACP International** under the **WellNest Technologies Pvt. Ltd.** brief.
+This submission comprises our complete Streamlit codebase ([app.py](app.py)), Streamlit theme config ([.streamlit/config.toml](.streamlit/config.toml)), dependency manifest ([requirements.txt](requirements.txt)), and documentation ([README.md](README.md)) built by **Subhaan Imamuddin Syed** (Candidate ID: `1000545`) and project partner **Path Gajea** for **IDAI 102: Python Programming** at **Aspee Nutan Academy / WACP International** under the **WellNest Technologies Pvt. Ltd.** brief.
 
-Foundational text-based starter routines were contributed by Subhan Syed, while the full Streamlit visual architecture, coastal waterfall welcome scene, animated SVG fluid chamber, five-avatar companion coach with over-hydration guardrails, custom container silhouettes, `+ Log Drink` modal workflow, cup converter, living wall of badges, in-memory Pillow `HeadlessTurtle` art vault, clock-time timeline and consistency analytics, light/dark dual palette system, and cloud deployment were engineered by Parth Pravinbhai Gajera in alignment with our FA-1 Canva visual atlas (`DAHars3Lfk4`).
+Foundational text-based starter routines were contributed by Subhan Syed, while the full Streamlit visual architecture, coastal waterfall welcome scene, animated SVG fluid chamber, five-avatar companion coach with over-hydration guardrails, custom container silhouettes, `+ Log Drink` modal workflow, cup converter, living wall of badges, in-memory Pillow `HeadlessTurtle` art vault, clock-time timeline and consistency analytics, light/dark dual palette system, and cloud deployment were engineered by Parth Pravinbhai Gajera in alignment with our FA-1 Canva visual atlas (`DAHaMtZ-7e8`).
 
-**Student Developer:** Parth Pravinbhai Gajera (Candidate ID: `1000544`)  
-**Project Partner:** Subhan Syed  
+**Student Developer:** Subhaan Imamuddin Syed (Candidate ID: `1000545`)  
+**Project Partner:** Path Gajea
 **Institution:** Aspee Nutan Academy / WACP International  
 **Status:** Complete & Verified
