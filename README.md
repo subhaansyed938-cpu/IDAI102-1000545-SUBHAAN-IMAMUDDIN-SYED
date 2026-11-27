@@ -22,7 +22,7 @@
 > **School / Institutional Partner:** Aspee Nutan Academy / WACP International  
 > **Foundational Planning Atlas:** [Canva Visual Atlas ID: DAHars3Lfk4](https://www.canva.com/design/DAHars3Lfk4/1NikvoNTGVTVM2JzmDzuBQ/edit)  
 > **Live Interactive Application:**  
-> **GitHub Repository URL:** [https://github.com/parthibcpana/IDAI102-1000544-PARTH-PARVINBHAI-GAJERA](https://github.com/parthibcpana/IDAI102-1000544-PARTH-PARVINBHAI-GAJERA)
+> **GitHub Repository URL:** https://github.com/subhaansyed938-cpu/IDAI102-1000545-SUBHAAN-IMAMUDDIN-SYED
 
 ---
 
