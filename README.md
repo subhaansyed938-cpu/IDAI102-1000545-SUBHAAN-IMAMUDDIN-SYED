@@ -21,8 +21,8 @@
 > **Project Partner:** Subhan Syed  
 > **School / Institutional Partner:** Aspee Nutan Academy / WACP International  
 > **Foundational Planning Atlas:** [Canva Visual Atlas ID: DAHars3Lfk4](https://www.canva.com/design/DAHars3Lfk4/1NikvoNTGVTVM2JzmDzuBQ/edit)  
-> **Live Interactive Application:**  
-> **GitHub Repository URL:** https://github.com/subhaansyed938-cpu/IDAI102-1000545-SUBHAAN-IMAMUDDIN-SYED
+> **Live Interactive Application:** [https://idai102-1000545-subhaan-imamuddin-syed-eyhgzunqeshe2epqp6gac6.streamlit.app/](https://idai102-1000545-subhaan-imamuddin-syed-eyhgzunqeshe2epqp6gac6.streamlit.app/)
+> **GitHub Repository URL:** [https://github.com/subhaansyed938-cpu/IDAI102-1000545-SUBHAAN-IMAMUDDIN-SYED](https://github.com/subhaansyed938-cpu/IDAI102-1000545-SUBHAAN-IMAMUDDIN-SYED)
 
 ---
 
