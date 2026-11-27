@@ -177,7 +177,7 @@ flowchart TD
 The opening screen pairs a custom base64-encoded coastal waterfall SVG scene (featuring alpine ridges, animated cascading falls, coastal coral lighthouse, reeds, a hydrated hiker holding a teal bottle, and HydroBuddy the Sea Turtle) with cohort calibration, companion selection, and a live 7-situation expression previewer.
 
 <div align="center">
-<img src="assets/screenshots/Screenshot 2026-11-27 171015.png" alt="Screen 1: Coastal Spring Welcome & Onboarding Gateway" width="850" style="border-radius: 12px; border: 1.5px solid #1A7887; box-shadow: 0 8px 24px rgba(15,41,51,0.12);"/>
+<img src="assets/Screenshot 2026-11-27 171015.png" alt="Screen 1: Coastal Spring Welcome & Onboarding Gateway" width="850" style="border-radius: 12px; border: 1.5px solid #1A7887; box-shadow: 0 8px 24px rgba(15,41,51,0.12);"/>
 <p><em>Figure 1: Coastal Oasis Light welcome screen with animated waterfall horizon art, Python-Turtle Sea Turtle live expression previewer, and cohort calibration.</em></p>
 </div>
 
