@@ -1063,7 +1063,7 @@ if "dark_theme" not in st.session_state:
     st.session_state.dark_theme = st.query_params.get("theme") == "dark"
 if "onboarded" not in st.session_state:
     st.session_state.onboarded = st.query_params.get("onboarded") in ["true", "1"]
-if "user_name" not in st.session_state: st.session_state.user_name = "Parth Gajera"
+if "user_name" not in st.session_state: st.session_state.user_name = "Subhaan Syed"
 if "user_avatar" not in st.session_state: st.session_state.user_avatar = list(COMPANIONS.keys())[0]
 if "age_cohort" not in st.session_state: st.session_state.age_cohort = list(AGE_GOALS.keys())[2]
 if "daily_goal" not in st.session_state: st.session_state.daily_goal = AGE_GOALS[st.session_state.age_cohort]["goal"]
